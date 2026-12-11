@@ -23,3 +23,4 @@ public static void main(String[] args){
     ArrayList<String> seatsMaterial = new ArrayList<>(List.of("Piel", "Tela premium"));
 
 }
+//Proyecto primera version conectada
